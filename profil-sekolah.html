@@ -4,82 +4,21 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="shell-type" content="web_standard" />
-  <title>Profil Sekolah - SMP Negeri 2 Tumpang</title>
+  <title>Profil Sekolah — SMP Negeri 2 Tumpang</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
   <link rel="icon" type="image/png" href="logo-school.png" />
   <link rel="apple-touch-icon" href="logo-school.png" />
-  <style>
-    @layer base {
-      html, body {
-        margin: 0;
-        padding: 0;
-        scroll-behavior: smooth;
-        background-color: #faf7f2;
-        color: #16222c;
-      }
-      body {
-        overscroll-behavior: none;
-        font-family: 'Plus Jakarta Sans', sans-serif;
-        font-size: 14px;
-        line-height: 22px;
-      }
-      h1, h2, h3, h4, .font-display, .font-headline-lg, .font-headline-md, .font-headline-sm {
-        font-family: 'Fraunces', Georgia, serif;
-      }
-      main > :first-child {
-        margin-top: 0 !important;
-      }
-      main > :last-child {
-        margin-bottom: 0 !important;
-      }
-    }
-    ::-webkit-scrollbar {
-      display: none;
-    }
-    .paper-grid {
-      background-image:
-        linear-gradient(to right, rgba(19, 78, 74, 0.045) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(19, 78, 74, 0.045) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-    .editorial-card {
-      box-shadow: 0 10px 30px -12px rgba(22, 34, 44, 0.09);
-    }
-    .editorial-card:hover {
-      box-shadow: 0 18px 36px -14px rgba(15, 118, 110, 0.16);
-    }
-  </style>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
     tailwind.config = {
-      darkMode: "class",
       theme: {
         extend: {
-          colors: {
-            "primary": "#0f766e",
-            "primary-container": "#ccfbf1",
-            "on-primary": "#ffffff",
-            "secondary": "#b45309",
-            "secondary-container": "#fef3c7",
-            "tertiary": "#1e3a5f",
-            "tertiary-container": "#e0e7ff",
-            "background": "#faf7f2",
-            "surface": "#ffffff",
-            "surface-container": "#f3efe6",
-            "on-background": "#16222c",
-            "on-surface": "#16222c",
-            "on-surface-variant": "#4b5b67",
-            "outline": "#cbd5e1",
-            "outline-variant": "#e2dcd0"
-          },
-          borderRadius: {
-            "DEFAULT": "0.375rem",
-            "lg": "0.625rem",
-            "xl": "0.875rem",
-            "full": "9999px"
+          fontFamily: {
+            display: ['"Outfit"', 'sans-serif'],
+            body: ['"DM Sans"', 'sans-serif'],
           },
           spacing: {
             "gutter": "1.5rem",
@@ -96,83 +35,169 @@
       }
     };
   </script>
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+        background-color: #FFFDF9;
+        color: #16222C;
+      }
+      body {
+        overscroll-behavior: none;
+        font-family: 'DM Sans', sans-serif;
+        font-size: 14px;
+        line-height: 22px;
+      }
+      h1, h2, h3, h4, .font-display {
+        font-family: 'Outfit', sans-serif;
+      }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+
+    ::-webkit-scrollbar { display: none; }
+
+    .hero-prism-bg {
+      background-image:
+        linear-gradient(125deg, rgba(255, 253, 250, 0.94) 0%, rgba(255, 247, 237, 0.85) 55%, rgba(240, 253, 250, 0.78) 100%),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrA4turjcWr8WzBi2LEMoX3Ss1cu9Mx_6LUYcvXEWgXDvQjZg7abaEPcAMaJLSuBI6TQ1LmyLFUbjm3CZLNHVc-HxHN92n1-K8cwipnYa3miMVuzyFDQM8jway19DBUZpiiejZjpvq2lfRdFQdJyfvnUUXicFZXyHJX8dA8Txtjy7s1JPPqt_DJuvVi04eRF8g_qgWhyzFGwHu78y-Lhbn5kMXojEZEnEMEwQZIj-UXG6oqNPcG0fIDFzRE');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-prism-bg {
+      background-image:
+        linear-gradient(180deg, rgba(255, 251, 246, 0.94) 0%, rgba(240, 253, 250, 0.90) 100%),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrA4turjcWr8WzBi2LEMoX3Ss1cu9Mx_6LUYcvXEWgXDvQjZg7abaEPcAMaJLSuBI6TQ1LmyLFUbjm3CZLNHVc-HxHN92n1-K8cwipnYa3miMVuzyFDQM8jway19DBUZpiiejZjpvq2lfRdFQdJyfvnUUXicFZXyHJX8dA8Txtjy7s1JPPqt_DJuvVi04eRF8g_qgWhyzFGwHu78y-Lhbn5kMXojEZEnEMEwQZIj-UXG6oqNPcG0fIDFzRE');
+      background-size: cover;
+      background-position: bottom center;
+    }
+
+    .prism-grid {
+      background-image:
+        linear-gradient(to right, rgba(234, 88, 12, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(13, 148, 136, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .btn-3d-teal-grad {
+      background: linear-gradient(180deg, #14B8A6 0%, #0D9488 50%, #0F766E 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 0 #115E59, 0 10px 20px -6px rgba(13, 148, 136, 0.35);
+      transition: transform 140ms ease, box-shadow 140ms ease, filter 140ms ease;
+    }
+    .btn-3d-teal-grad:hover { filter: brightness(1.05); transform: translateY(-1px); }
+    .btn-3d-teal-grad:active { transform: translateY(3px); box-shadow: 0 1px 0 #115E59; }
+
+    .btn-3d-cream {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFF7ED 100%);
+      box-shadow: inset 0 1px 0 #FFFFFF, 0 4px 0 #FED7AA, 0 10px 20px -6px rgba(154, 52, 18, 0.12);
+      transition: transform 140ms ease, box-shadow 140ms ease;
+    }
+    .btn-3d-cream:hover { transform: translateY(-1px); }
+    .btn-3d-cream:active { transform: translateY(3px); box-shadow: 0 1px 0 #FED7AA; }
+
+    .prism-card {
+      box-shadow: 0 10px 30px -12px rgba(22, 34, 44, 0.08);
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+    .prism-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 36px -14px rgba(13, 148, 136, 0.16);
+    }
+  </style>
 </head>
-<body class="bg-[#faf7f2] text-[#16222c] antialiased flex flex-col min-h-screen selection:bg-teal-700/15 selection:text-teal-900">
+<body class="bg-[#FFFDF9] text-[#16222C] antialiased flex flex-col min-h-screen selection:bg-orange-500/15 selection:text-orange-900">
+
   <!-- HEADER / TOP NAVBAR -->
-  <header class="fixed top-0 left-0 right-0 z-50 bg-[#faf7f2]/92 backdrop-blur-md border-b border-[#e2dcd0] shadow-[0_4px_20px_rgba(22,34,44,0.04)]">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/85 backdrop-blur-xl border-b border-orange-100 shadow-[0_4px_20px_rgba(234,88,12,0.04)]">
     <div class="h-20 max-w-[1180px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-space-md">
       <!-- Brand Identity -->
       <a href="index.html" class="flex items-center gap-space-sm md:gap-space-md min-w-0">
-        <div class="relative p-1.5 rounded-xl bg-white border border-[#e2dcd0] shadow-xs flex-shrink-0">
+        <div class="relative p-1.5 rounded-xl bg-gradient-to-br from-orange-50 to-teal-50 border border-orange-200/70 shadow-xs flex-shrink-0">
           <img alt="Logo SMP Negeri 2 Tumpang" class="h-8 w-auto object-contain" src="logo-school.png" />
         </div>
         <div class="flex items-center gap-space-sm truncate">
-          <span class="text-base sm:text-lg text-[#16222c] font-bold tracking-tight truncate">SMP NEGERI 2 TUMPANG</span>
-          <span class="hidden sm:inline-block text-[#cbd5e1] font-light">|</span>
-          <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-teal-900/8 border border-teal-800/20 text-teal-800 text-xs font-semibold whitespace-nowrap">
-            <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+          <span class="font-display text-base sm:text-lg text-[#16222C] font-extrabold tracking-tight truncate">SMP NEGERI 2 TUMPANG</span>
+          <span class="hidden sm:inline-block text-orange-200 font-light">|</span>
+          <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-800 text-xs font-semibold whitespace-nowrap">
+            <span class="w-1.5 h-1.5 rounded-full bg-teal-600"></span>
             Info SPMB 2027
           </span>
         </div>
       </a>
 
+      <!-- Desktop Navigation -->
       <div class="flex items-center gap-space-md">
         <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-space-lg">
-          <a class="py-2 text-sm font-medium text-[#475569] hover:text-teal-800 transition-all whitespace-nowrap" href="index.html">Beranda</a>
-          <a class="py-2 text-sm font-medium text-[#475569] hover:text-teal-800 transition-all whitespace-nowrap" href="jalur-syarat.html">Jalur &amp; Syarat</a>
-          <a class="py-2 text-sm font-medium text-[#475569] hover:text-teal-800 transition-all whitespace-nowrap" href="jadwal-alur.html">Jadwal &amp; Alur</a>
-          <a aria-current="page" class="py-2 text-sm text-teal-800 font-bold border-b-2 border-amber-600 transition-all whitespace-nowrap" href="profil-sekolah.html">Profil Sekolah</a>
-          <a class="py-2 text-sm font-medium text-[#475569] hover:text-teal-800 transition-all whitespace-nowrap" href="faq-kontak.html">FAQ &amp; Kontak</a>
+          <a class="py-2 text-sm font-semibold text-slate-600 hover:text-teal-700 transition-all whitespace-nowrap" href="index.html">Beranda</a>
+          <a class="py-2 text-sm font-semibold text-slate-600 hover:text-teal-700 transition-all whitespace-nowrap" href="jalur-syarat.html">Jalur &amp; Syarat</a>
+          <a class="py-2 text-sm font-semibold text-slate-600 hover:text-teal-700 transition-all whitespace-nowrap" href="jadwal-alur.html">Jadwal &amp; Alur</a>
+          <a aria-current="page" class="py-2 text-sm text-orange-600 font-bold border-b-2 border-orange-500 transition-all whitespace-nowrap" href="profil-sekolah.html">Profil Sekolah</a>
+          <a class="py-2 text-sm font-semibold text-slate-600 hover:text-teal-700 transition-all whitespace-nowrap" href="faq-kontak.html">FAQ &amp; Kontak</a>
         </nav>
 
-        <button aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka Menu Navigasi" id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white border border-[#dcd5c7] text-[#16222c] hover:bg-[#f3efe6] hover:border-teal-700/40 transition-colors shadow-xs">
+        <!-- Mobile Menu Toggle Button -->
+        <button aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka Menu Navigasi" id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white border border-orange-200 text-[#16222C] hover:bg-orange-50 transition-colors shadow-xs">
           <span class="material-symbols-outlined text-[22px]" id="mobile-menu-icon">menu</span>
         </button>
       </div>
     </div>
 
-    <div id="mobile-menu" class="hidden lg:hidden bg-[#faf7f2]/98 backdrop-blur-md border-t border-[#e2dcd0] px-margin-mobile py-space-md shadow-lg">
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white/98 backdrop-blur-xl border-t border-orange-100 px-margin-mobile py-space-md shadow-lg">
       <nav aria-label="Navigasi Mobile" class="flex flex-col gap-1">
-        <a class="px-3 py-2.5 rounded-lg text-[#334155] hover:bg-[#f3efe6] hover:text-teal-800 font-medium text-sm transition-colors" href="index.html">Beranda</a>
-        <a class="px-3 py-2.5 rounded-lg text-[#334155] hover:bg-[#f3efe6] hover:text-teal-800 font-medium text-sm transition-colors" href="jalur-syarat.html">Jalur &amp; Syarat</a>
-        <a class="px-3 py-2.5 rounded-lg text-[#334155] hover:bg-[#f3efe6] hover:text-teal-800 font-medium text-sm transition-colors" href="jadwal-alur.html">Jadwal &amp; Alur</a>
-        <a aria-current="page" class="px-3 py-2.5 rounded-lg bg-teal-900/10 border border-teal-800/20 text-teal-900 font-bold text-sm" href="profil-sekolah.html">Profil Sekolah</a>
-        <a class="px-3 py-2.5 rounded-lg text-[#334155] hover:bg-[#f3efe6] hover:text-teal-800 font-medium text-sm transition-colors" href="faq-kontak.html">FAQ &amp; Kontak</a>
+        <a class="px-3 py-2.5 rounded-xl text-slate-700 hover:bg-teal-50/70 hover:text-teal-800 font-medium text-sm transition-colors" href="index.html">Beranda</a>
+        <a class="px-3 py-2.5 rounded-xl text-slate-700 hover:bg-teal-50/70 hover:text-teal-800 font-medium text-sm transition-colors" href="jalur-syarat.html">Jalur &amp; Syarat</a>
+        <a class="px-3 py-2.5 rounded-xl text-slate-700 hover:bg-teal-50/70 hover:text-teal-800 font-medium text-sm transition-colors" href="jadwal-alur.html">Jadwal &amp; Alur</a>
+        <a aria-current="page" class="px-3 py-2.5 rounded-xl bg-orange-50 border border-orange-200 text-orange-800 font-bold text-sm" href="profil-sekolah.html">Profil Sekolah</a>
+        <a class="px-3 py-2.5 rounded-xl text-slate-700 hover:bg-teal-50/70 hover:text-teal-800 font-medium text-sm transition-colors" href="faq-kontak.html">FAQ &amp; Kontak</a>
       </nav>
     </div>
   </header>
 
-  <main class="w-full pt-20 bg-[#faf7f2] flex-1">
+  <main class="w-full pt-20 bg-[#FFFDF9] flex-1">
     <div class="flex flex-col w-full">
       <!-- Section 1: Header Profil -->
-      <section class="w-full relative overflow-hidden bg-[#faf7f2] py-space-xl md:py-16 border-b border-[#e2dcd0] paper-grid">
+      <section class="w-full relative overflow-hidden hero-prism-bg py-space-xl md:py-16 border-b border-orange-100">
         <div class="max-w-[1180px] mx-auto px-margin-mobile md:px-margin relative z-10">
-          <nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-[#64748b] mb-space-md text-xs font-medium">
-            <a class="hover:text-teal-800 transition-colors flex items-center gap-1" href="index.html">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-slate-500 mb-space-md text-xs font-medium">
+            <a class="hover:text-teal-700 transition-colors flex items-center gap-1" href="index.html">
               <span class="material-symbols-outlined text-[16px]">home</span>
               <span>Beranda</span>
             </a>
-            <span class="material-symbols-outlined text-[14px] text-[#cbd5e1]">chevron_right</span>
-            <span class="text-teal-800 font-bold">Profil Sekolah</span>
+            <span class="material-symbols-outlined text-[14px] text-orange-300">chevron_right</span>
+            <span class="text-orange-600 font-bold">Profil Sekolah</span>
           </nav>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
             <div class="lg:col-span-7 flex flex-col gap-space-sm">
-              <div class="inline-flex items-center gap-1.5 self-start px-3.5 py-1.5 rounded-full bg-white border border-[#dcd5c7] text-teal-900 text-xs uppercase tracking-wider font-bold mb-1 shadow-2xs">
-                <span class="material-symbols-outlined text-[15px] text-amber-600" style="font-variation-settings: 'FILL' 1;">school</span>
+              <div class="inline-flex items-center gap-1.5 self-start px-3.5 py-1.5 rounded-full bg-white/95 border border-orange-200 text-orange-800 text-xs uppercase tracking-wider font-bold mb-1 shadow-2xs">
+                <span class="material-symbols-outlined text-[15px] text-teal-600" style="font-variation-settings: 'FILL' 1;">school</span>
                 <span>Identitas Satuan Pendidikan</span>
               </div>
-              <h1 class="text-[28px] sm:text-[36px] lg:text-[42px] leading-[1.14] font-bold text-[#16222c] tracking-tight">
-                Profil SMP Negeri 2 Tumpang
+              <h1 class="text-[30px] sm:text-[38px] lg:text-[44px] leading-[1.12] font-extrabold text-[#16222C] tracking-tight">
+                Profil <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 via-amber-500 to-teal-600">SMP Negeri 2 Tumpang</span>
               </h1>
-              <p class="text-base leading-[26px] text-[#475569]">
+              <p class="text-base leading-[26px] text-slate-700">
                 Sekolah menengah pertama negeri di Kecamatan Tumpang, Kabupaten Malang yang berkomitmen menghadirkan pembelajaran bermutu, pembinaan karakter, serta lingkungan sekolah yang kondusif.
               </p>
             </div>
 
             <div class="lg:col-span-5 relative mt-space-sm lg:mt-0">
-              <div class="relative p-2.5 rounded-2xl bg-white border border-[#e2dcd0] editorial-card">
-                <div class="rounded-xl overflow-hidden bg-[#f3efe6]">
+              <div class="relative p-2.5 rounded-2xl bg-white/95 border border-orange-200/80 prism-card">
+                <div class="rounded-xl overflow-hidden bg-orange-50">
                   <img alt="Profil siswa dan lingkungan SMP Negeri 2 Tumpang" class="w-full h-[240px] sm:h-[300px] lg:h-[320px] object-cover object-top" src="gambar-profil.webp" />
                 </div>
               </div>
@@ -182,64 +207,64 @@
       </section>
 
       <!-- Section 2: Visi, Misi & Ringkasan Sekolah -->
-      <section class="w-full bg-[#f3efe6]/70 py-space-xl border-b border-[#e2dcd0]">
+      <section class="w-full bg-orange-50/40 prism-grid py-space-xl border-b border-orange-100">
         <div class="max-w-[1180px] mx-auto px-margin-mobile md:px-margin">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
-            <div class="relative lg:col-span-6 bg-white rounded-xl p-space-lg border border-[#e2dcd0] hover:border-teal-800/45 editorial-card flex flex-col gap-space-md transition-all duration-200">
+            <div class="relative lg:col-span-6 bg-white/95 rounded-2xl p-space-lg border border-orange-100 hover:border-teal-400 prism-card flex flex-col gap-space-md transition-all duration-200">
               <div class="flex items-center gap-space-sm">
-                <span class="w-10 h-10 rounded-xl bg-teal-900/10 border border-teal-800/15 text-teal-800 flex items-center justify-center flex-shrink-0">
+                <span class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center flex-shrink-0">
                   <span class="material-symbols-outlined text-[22px]">visibility</span>
                 </span>
-                <h2 class="text-xl font-bold text-[#16222c]">Visi &amp; Arah Pengembangan</h2>
+                <h2 class="text-xl font-bold text-[#16222C]">Visi &amp; Arah Pengembangan</h2>
               </div>
-              <p class="text-sm text-[#475569] leading-relaxed">
+              <p class="text-sm text-slate-600 leading-relaxed">
                 Mewujudkan peserta didik yang beriman dan bertakwa, berkarakter, berprestasi akademik maupun non-akademik, serta peduli dan berbudaya lingkungan.
               </p>
-              <div class="bg-[#faf7f2] border border-[#e2dcd0] rounded-xl p-space-md">
-                <h3 class="text-sm font-bold text-teal-900 mb-2">Pokok Misi Utama</h3>
-                <ul class="space-y-2 text-xs text-[#334155]">
+              <div class="bg-orange-50/40 border border-orange-100 rounded-xl p-space-md">
+                <h3 class="text-sm font-bold text-teal-800 mb-2">Pokok Misi Utama</h3>
+                <ul class="space-y-2 text-xs text-slate-700">
                   <li class="flex items-start gap-2">
-                    <span class="material-symbols-outlined text-teal-700 text-[16px] flex-shrink-0 mt-0.5">check_circle</span>
+                    <span class="material-symbols-outlined text-teal-600 text-[16px] flex-shrink-0 mt-0.5">check_circle</span>
                     <span>Menyelenggarakan pembelajaran aktif, efektif, dan berpusat pada kebutuhan peserta didik.</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="material-symbols-outlined text-teal-700 text-[16px] flex-shrink-0 mt-0.5">check_circle</span>
+                    <span class="material-symbols-outlined text-teal-600 text-[16px] flex-shrink-0 mt-0.5">check_circle</span>
                     <span>Menumbuhkan kedisiplinan, sikap saling menghargai, dan nilai-nilai karakter luhur.</span>
                   </li>
                   <li class="flex items-start gap-2">
-                    <span class="material-symbols-outlined text-teal-700 text-[16px] flex-shrink-0 mt-0.5">check_circle</span>
+                    <span class="material-symbols-outlined text-teal-600 text-[16px] flex-shrink-0 mt-0.5">check_circle</span>
                     <span>Mengembangkan potensi minat dan bakat siswa melalui kegiatan kokurikuler dan ekstrakurikuler.</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <div class="relative lg:col-span-6 bg-white rounded-xl p-space-lg border border-[#e2dcd0] hover:border-amber-600/50 editorial-card flex flex-col gap-space-md transition-all duration-200">
+            <div class="relative lg:col-span-6 bg-white/95 rounded-2xl p-space-lg border border-orange-100 hover:border-orange-400 prism-card flex flex-col gap-space-md transition-all duration-200">
               <div class="flex items-center gap-space-sm">
-                <span class="w-10 h-10 rounded-xl bg-amber-500/12 border border-amber-600/20 text-amber-800 flex items-center justify-center flex-shrink-0">
+                <span class="w-10 h-10 rounded-xl bg-orange-50 border border-orange-200 text-orange-600 flex items-center justify-center flex-shrink-0">
                   <span class="material-symbols-outlined text-[22px]">apartment</span>
                 </span>
-                <h2 class="text-xl font-bold text-[#16222c]">Fasilitas &amp; Kegiatan Siswa</h2>
+                <h2 class="text-xl font-bold text-[#16222C]">Fasilitas &amp; Kegiatan Siswa</h2>
               </div>
-              <p class="text-sm text-[#475569] leading-relaxed">
+              <p class="text-sm text-slate-600 leading-relaxed">
                 Lingkungan belajar dilengkapi ruang kelas, fasilitas praktik/laboratorium, perpustakaan, sarana ibadah, serta area olahraga dan kegiatan siswa.
               </p>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
-                <div class="bg-[#faf7f2] border border-[#e2dcd0] hover:border-teal-800/35 transition-colors p-space-md rounded-xl">
-                  <h3 class="text-sm font-bold text-teal-900">Pembelajaran &amp; Literasi</h3>
-                  <p class="text-xs text-[#475569] mt-1">Ruang belajar, perpustakaan, laboratorium, dan media pendukung pembelajaran.</p>
+                <div class="bg-orange-50/40 border border-orange-100 hover:border-teal-400 transition-colors p-space-md rounded-xl">
+                  <h3 class="text-sm font-bold text-teal-800">Pembelajaran &amp; Literasi</h3>
+                  <p class="text-xs text-slate-600 mt-1">Ruang belajar, perpustakaan, laboratorium, dan media pendukung pembelajaran.</p>
                 </div>
-                <div class="bg-[#faf7f2] border border-[#e2dcd0] hover:border-amber-600/40 transition-colors p-space-md rounded-xl">
-                  <h3 class="text-sm font-bold text-amber-900">Ekstrakurikuler</h3>
-                  <p class="text-xs text-[#475569] mt-1">Pramuka, seni budaya, olahraga, serta pembinaan bakat dan kepemimpinan siswa.</p>
+                <div class="bg-orange-50/40 border border-orange-100 hover:border-orange-400 transition-colors p-space-md rounded-xl">
+                  <h3 class="text-sm font-bold text-orange-700">Ekstrakurikuler</h3>
+                  <p class="text-xs text-slate-600 mt-1">Pramuka, seni budaya, olahraga, serta pembinaan bakat dan kepemimpinan siswa.</p>
                 </div>
-                <div class="bg-[#faf7f2] border border-[#e2dcd0] hover:border-indigo-700/35 transition-colors p-space-md rounded-xl">
-                  <h3 class="text-sm font-bold text-indigo-950">Pembinaan Karakter</h3>
-                  <p class="text-xs text-[#475569] mt-1">Kegiatan keagamaan, ketertiban sekolah, dan kepedulian terhadap lingkungan.</p>
+                <div class="bg-orange-50/40 border border-orange-100 hover:border-amber-400 transition-colors p-space-md rounded-xl">
+                  <h3 class="text-sm font-bold text-amber-800">Pembinaan Karakter</h3>
+                  <p class="text-xs text-slate-600 mt-1">Kegiatan keagamaan, ketertiban sekolah, dan kepedulian terhadap lingkungan.</p>
                 </div>
-                <div class="bg-[#faf7f2] border border-[#e2dcd0] hover:border-sky-800/35 transition-colors p-space-md rounded-xl">
-                  <h3 class="text-sm font-bold text-sky-950">Layanan Pendidikan</h3>
-                  <p class="text-xs text-[#475569] mt-1">Pendampingan wali kelas, bimbingan konseling, dan komunikasi dengan orang tua.</p>
+                <div class="bg-orange-50/40 border border-orange-100 hover:border-sky-400 transition-colors p-space-md rounded-xl">
+                  <h3 class="text-sm font-bold text-sky-800">Layanan Pendidikan</h3>
+                  <p class="text-xs text-slate-600 mt-1">Pendampingan wali kelas, bimbingan konseling, dan komunikasi dengan orang tua.</p>
                 </div>
               </div>
             </div>
@@ -248,20 +273,20 @@
       </section>
 
       <!-- Section 3: Navigasi Informasi Lanjutan -->
-      <section class="w-full bg-[#faf7f2] py-space-xl">
+      <section class="w-full section-prism-bg py-space-xl">
         <div class="max-w-[1180px] mx-auto px-margin-mobile md:px-margin">
-          <div class="bg-white border border-teal-800/25 editorial-card rounded-xl p-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+          <div class="bg-white/95 border border-orange-200 prism-card rounded-2xl p-space-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
             <div>
-              <h2 class="text-lg font-bold text-[#16222c]">Informasi Sistem Penerimaan Murid Baru</h2>
-              <p class="text-sm text-[#475569]">Lihat rincian jalur penerimaan, kelengkapan berkas, serta jadwal pelaksanaan di halaman berikut.</p>
+              <h2 class="text-lg font-bold text-[#16222C]">Informasi Sistem Penerimaan Murid Baru</h2>
+              <p class="text-sm text-slate-600">Lihat rincian jalur penerimaan, kelengkapan berkas, serta jadwal pelaksanaan di halaman berikut.</p>
             </div>
-            <div class="flex flex-wrap items-center gap-space-sm">
-              <a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-800 hover:bg-teal-900 text-white text-sm font-semibold transition-all shadow-sm hover:-translate-y-0.5" href="jalur-syarat.html">
+            <div class="flex flex-wrap items-center gap-3">
+              <a class="btn-3d-teal-grad inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-white text-sm font-semibold" href="jalur-syarat.html">
                 <span>Jalur &amp; Syarat</span>
                 <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
               </a>
-              <a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#faf7f2] hover:bg-[#f3efe6] text-[#16222c] border border-[#d6cfc0] hover:border-teal-800/40 text-sm font-semibold transition-all" href="jadwal-alur.html">
-                <span class="material-symbols-outlined text-[18px] text-amber-700">calendar_month</span>
+              <a class="btn-3d-cream inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-[#16222C] border border-orange-200 text-sm font-semibold" href="jadwal-alur.html">
+                <span class="material-symbols-outlined text-[18px] text-orange-600">calendar_month</span>
                 <span>Jadwal &amp; Alur</span>
               </a>
             </div>
@@ -272,20 +297,20 @@
   </main>
 
   <!-- FOOTER -->
-  <footer class="w-full bg-[#16222c] text-slate-200 border-t border-[#243544] mt-auto relative">
+  <footer class="w-full bg-[#16222C] text-slate-200 border-t border-orange-500/30 mt-auto relative">
     <div class="max-w-[1180px] mx-auto px-margin-mobile md:px-margin py-space-xl">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
         <div class="md:col-span-5 flex flex-col gap-space-sm">
           <div class="flex items-center gap-space-sm">
-            <span class="font-display text-lg text-white font-bold tracking-tight">SMP NEGERI 2 TUMPANG</span>
+            <span class="font-display text-lg text-white font-extrabold tracking-tight">SMP NEGERI 2 TUMPANG</span>
           </div>
           <p class="text-sm text-slate-300/90 max-w-sm">
-            Layanan Pusat Informasi Sistem Penerimaan Murid Baru (PPDB) Tahun Ajaran 2027/2028. Portal informasi resmi jalur penerimaan, persyaratan, dan jadwal pelaksanaan.
+            Layanan Pusat Informasi Sistem Penerimaan Murid Baru (SPMB) Tahun Ajaran 2027/2028. Portal informasi resmi jalur penerimaan, persyaratan, dan jadwal pelaksanaan.
           </p>
         </div>
 
         <div class="md:col-span-4 flex flex-col gap-space-xs">
-          <span class="text-sm text-amber-300 font-semibold uppercase tracking-wider mb-space-xs">Informasi &amp; Tautan</span>
+          <span class="text-sm text-orange-300 font-semibold uppercase tracking-wider mb-space-xs">Informasi &amp; Tautan</span>
           <a class="text-sm text-slate-300 hover:text-white transition-colors" href="index.html">Beranda Informasi</a>
           <a class="text-sm text-slate-300 hover:text-white transition-colors" href="jalur-syarat.html">Jalur Penerimaan &amp; Syarat</a>
           <a class="text-sm text-slate-300 hover:text-white transition-colors" href="jadwal-alur.html">Jadwal &amp; Alur Pelaksanaan</a>
@@ -293,7 +318,7 @@
         </div>
 
         <div class="md:col-span-3 flex flex-col gap-space-xs">
-          <span class="text-sm text-amber-300 font-semibold uppercase tracking-wider mb-space-xs">Sekretariat PPDB</span>
+          <span class="text-sm text-orange-300 font-semibold uppercase tracking-wider mb-space-xs">Sekretariat SPMB</span>
           <p class="text-xs text-slate-300/90">
             SMP Negeri 2 Tumpang, Kec. Tumpang, Kabupaten Malang, Jawa Timur 65156
           </p>
@@ -305,8 +330,8 @@
 
       <div class="border-t border-slate-700/80 mt-space-xl pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm text-slate-400 text-xs">
         <span>&copy; 2027 SMP Negeri 2 Tumpang. Hak cipta dilindungi undang-undang</span>
-        <span class="text-amber-300 flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+        <span class="text-orange-300 flex items-center gap-1.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
           Portal SPMB SMP Negeri 2 Tumpang
         </span>
       </div>
@@ -330,3 +355,6 @@
   </script>
 </body>
 </html>
+```[cite: 17]
+
+Silakan kirim file terakhir (**`faq-kontak`**) jika ingin sekalian diseragamkan!
