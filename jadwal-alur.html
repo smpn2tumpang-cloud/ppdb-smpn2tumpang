@@ -465,11 +465,15 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
             <!-- Step 1 -->
-            <div class="bg-[#0d1322]/90 border border-cyan-500/25 hover:border-cyan-400 p-space-lg rounded-xl shadow-lg flex flex-col justify-between transition-all">
-              <div class="flex flex-col gap-space-sm">
+            <div class="relative overflow-hidden bg-gradient-to-br from-cyan-950/55 via-[#0d1322]/95 to-[#0d1322]/90 border border-cyan-400/50 hover:border-cyan-300 p-space-lg rounded-xl shadow-[0_0_30px_rgba(34,211,238,0.22)] hover:shadow-[0_0_40px_rgba(34,211,238,0.35)] flex flex-col justify-between transition-all duration-300">
+              <!-- Efek cahaya glow di latar belakang -->
+              <div class="pointer-events-none absolute -top-12 -left-12 w-40 h-40 rounded-full bg-cyan-400/20 blur-2xl"></div>
+              <div class="pointer-events-none absolute -bottom-14 -right-10 w-44 h-44 rounded-full bg-cyan-500/15 blur-3xl"></div>
+            
+              <div class="relative z-10 flex flex-col gap-space-sm">
                 <div class="flex items-center justify-between">
-                  <span class="w-9 h-9 rounded-lg bg-cyan-950 border border-cyan-400 text-cyan-300 text-base font-bold flex items-center justify-center shadow-[0_0_12px_rgba(0,240,255,0.3)]">1</span>
-                  <span class="material-symbols-outlined text-cyan-400 text-[28px]">receipt_long</span>
+                  <span class="w-9 h-9 rounded-lg bg-cyan-950 border border-cyan-400 text-cyan-300 text-base font-bold flex items-center justify-center shadow-[0_0_16px_rgba(34,211,238,0.45),inset_0_0_10px_rgba(34,211,238,0.2)]">1</span>
+                  <span class="material-symbols-outlined text-cyan-300 text-[28px] drop-shadow-[0_0_10px_rgba(34,211,238,0.65)]">receipt_long</span>
                 </div>
                 <h3 class="text-lg text-white font-bold mt-space-xs">
                   Informasi &amp; Antrean
@@ -478,18 +482,23 @@
                   Calon murid atau orang tua/wali memperoleh informasi jalur, persyaratan, dan antrean pelayanan sesuai jadwal yang berlaku.
                 </p>
               </div>
-              <div class="mt-space-md pt-space-xs border-t border-slate-800/80 text-xs text-cyan-300 font-semibold flex items-center gap-1">
+            
+              <div class="relative z-10 mt-space-md pt-space-xs border-t border-cyan-500/25 text-xs text-cyan-300 font-semibold flex items-center gap-1">
                 <span>Loket Informasi SPMB</span>
                 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
               </div>
             </div>
 
             <!-- Step 2 -->
-            <div class="bg-[#0d1322]/90 border border-blue-500/25 hover:border-blue-400 p-space-lg rounded-xl shadow-lg flex flex-col justify-between transition-all">
-              <div class="flex flex-col gap-space-sm">
+            <div class="relative overflow-hidden bg-gradient-to-br from-blue-950/55 via-[#0d1322]/95 to-[#0d1322]/90 border border-blue-400/50 hover:border-blue-300 p-space-lg rounded-xl shadow-[0_0_30px_rgba(59,130,246,0.22)] hover:shadow-[0_0_40px_rgba(59,130,246,0.35)] flex flex-col justify-between transition-all duration-300">
+              <!-- Efek cahaya glow di latar belakang -->
+              <div class="pointer-events-none absolute -top-12 -left-12 w-40 h-40 rounded-full bg-blue-400/20 blur-2xl"></div>
+              <div class="pointer-events-none absolute -bottom-14 -right-10 w-44 h-44 rounded-full bg-blue-500/15 blur-3xl"></div>
+            
+              <div class="relative z-10 flex flex-col gap-space-sm">
                 <div class="flex items-center justify-between">
-                  <span class="w-9 h-9 rounded-lg bg-blue-950 border border-blue-400 text-blue-300 text-base font-bold flex items-center justify-center shadow-[0_0_12px_rgba(59,130,246,0.3)]">2</span>
-                  <span class="material-symbols-outlined text-blue-400 text-[28px]">pin_drop</span>
+                  <span class="w-9 h-9 rounded-lg bg-blue-950 border border-blue-400 text-blue-300 text-base font-bold flex items-center justify-center shadow-[0_0_16px_rgba(59,130,246,0.45),inset_0_0_10px_rgba(59,130,246,0.2)]">2</span>
+                  <span class="material-symbols-outlined text-blue-300 text-[28px] drop-shadow-[0_0_10px_rgba(59,130,246,0.65)]">pin_drop</span>
                 </div>
                 <h3 class="text-lg text-white font-bold mt-space-xs">
                   Pengecekan Kelengkapan
@@ -498,7 +507,8 @@
                   Petugas memeriksa kesesuaian dokumen persyaratan dan informasi pendukung sesuai jalur yang dipilih.
                 </p>
               </div>
-              <div class="mt-space-md pt-space-xs border-t border-slate-800/80 text-xs text-blue-300 font-semibold flex items-center gap-1">
+            
+              <div class="relative z-10 mt-space-md pt-space-xs border-t border-blue-500/25 text-xs text-blue-300 font-semibold flex items-center gap-1">
                 <span>Meja Pelayanan Berkas</span>
                 <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
               </div>
@@ -530,11 +540,15 @@
             </div>
 
             <!-- Step 4 -->
-            <div class="bg-[#0d1322]/90 border border-indigo-500/25 hover:border-indigo-400 p-space-lg rounded-xl shadow-lg flex flex-col justify-between transition-all">
-              <div class="flex flex-col gap-space-sm">
+            <div class="relative overflow-hidden bg-gradient-to-br from-indigo-950/55 via-[#0d1322]/95 to-[#0d1322]/90 border border-indigo-400/50 hover:border-indigo-300 p-space-lg rounded-xl shadow-[0_0_30px_rgba(99,102,241,0.22)] hover:shadow-[0_0_40px_rgba(99,102,241,0.35)] flex flex-col justify-between transition-all duration-300">
+              <!-- Efek cahaya glow di latar belakang -->
+              <div class="pointer-events-none absolute -top-12 -left-12 w-40 h-40 rounded-full bg-indigo-400/20 blur-2xl"></div>
+              <div class="pointer-events-none absolute -bottom-14 -right-10 w-44 h-44 rounded-full bg-indigo-500/15 blur-3xl"></div>
+            
+              <div class="relative z-10 flex flex-col gap-space-sm">
                 <div class="flex items-center justify-between">
-                  <span class="w-9 h-9 rounded-lg bg-indigo-950 border border-indigo-400 text-indigo-300 text-base font-bold flex items-center justify-center shadow-[0_0_12px_rgba(99,102,241,0.3)]">4</span>
-                  <span class="material-symbols-outlined text-indigo-400 text-[28px]">assignment_turned_in</span>
+                  <span class="w-9 h-9 rounded-lg bg-indigo-950 border border-indigo-400 text-indigo-300 text-base font-bold flex items-center justify-center shadow-[0_0_16px_rgba(99,102,241,0.45),inset_0_0_10px_rgba(99,102,241,0.2)]">4</span>
+                  <span class="material-symbols-outlined text-indigo-300 text-[28px] drop-shadow-[0_0_10px_rgba(99,102,241,0.65)]">assignment_turned_in</span>
                 </div>
                 <h3 class="text-lg text-white font-bold mt-space-xs">
                   Pengumuman &amp; Daftar Ulang
@@ -543,12 +557,12 @@
                   Mengikuti pengumuman resmi dan melaksanakan daftar ulang sesuai jadwal yang ditetapkan pihak sekolah.
                 </p>
               </div>
-              <div class="mt-space-md pt-space-xs border-t border-slate-800/80 text-xs text-indigo-300 font-semibold flex items-center gap-1">
+            
+              <div class="relative z-10 mt-space-md pt-space-xs border-t border-indigo-500/25 text-xs text-indigo-300 font-semibold flex items-center gap-1">
                 <span>Tahap Penetapan</span>
                 <span class="material-symbols-outlined text-[16px]">check_circle</span>
               </div>
             </div>
-          </div>
 
           <div class="bg-[#0d1322]/90 border border-cyan-500/30 p-space-md rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
             <div class="flex items-center gap-space-sm">
